@@ -1,5 +1,11 @@
 # Changelog
 
+## v22.7.0 (2026-11-29)
+
+### What's new
+- Support banner, spacer, group, heading and paragraph form fields. b2f95f20 by @robdekort
+- Improved image choice field. b2f95f20 by @robdekort
+
 ## v22.6.3 (2026-11-27)
 
 ### What's improved
