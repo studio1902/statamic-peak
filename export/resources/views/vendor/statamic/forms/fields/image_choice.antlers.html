@@ -1,7 +1,7 @@
 <fieldset
     :aria-invalid="form.invalid('{{ handle }}')"
     style="--columns: repeat({{ columns }}, minmax(0, 1fr))"
-    class="grid grid-cols-(--columns) gap-4 outline-primary"
+    class="grid md:grid-cols-(--columns) gap-4 outline-primary"
     id="{{ handle }}"
     {{ instructions ?= 'aria-describedBy="{handle}-instructions"' }}
 >
@@ -24,9 +24,9 @@
                     aria-describedby="{{ id }}-instructions"
                 {{ /if }}
             >
-            <div class="stack-1 p-1 rounded-lg border peer-checked:shadow-lg peer-checked:border-primary peer-focus:outline-4 peer-focus:outline-primary/50">
+            <div class="stack-1 p-1 rounded-lg border border-neutral/30 peer-checked:shadow-lg peer-checked:border-primary peer-focus:outline-4 peer-focus:outline-primary/50">
                 <figure class="aspect-(--aspect-ratio)" style="--aspect-ratio: {{ aspect_ratio }}">
-                    {{ picture :image="image" class="w-full" cover="true" sizes="300px" class="rounded" }}
+                    {{ picture :image="image" class="w-full" cover="true" :aspect_ratio="aspect_ratio" sizes="300px" class="rounded" }}
                 </figure>
 
                 <p class="pb-1 px-2 text-center">{{ label ?? key }}</p>

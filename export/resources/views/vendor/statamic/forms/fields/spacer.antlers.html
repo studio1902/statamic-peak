@@ -1,0 +1,9 @@
+<div {{ switch(
+    (width == '25') => 'md:col-span-3',
+    (width == '33') => 'md:col-span-4',
+    (width == '50') => 'md:col-span-6',
+    (width == '66') => 'md:col-span-8',
+    (width == '75') => 'md:col-span-9',
+    () => 'md:col-span-12'
+)}}
+"></div>

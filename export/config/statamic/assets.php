@@ -332,7 +332,7 @@ return [
     */
 
     'image_choice_images' => [
-        'container' => 'assets',
+        'container' => 'images',
         'folder' => null,
     ],
 

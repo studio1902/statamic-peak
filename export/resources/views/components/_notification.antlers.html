@@ -11,9 +11,11 @@
     class="
         rounded border p-4
         {{ switch(
+            (type == 'notice') => 'bg-gray-50 border-gray-700',
+            (type == 'tip') => 'bg-blue-50 border-blue-700',
+            (type == 'warning') => 'bg-yellow-50 border-yellow-700',
             (type == 'success') => 'bg-green-50 border-green-700',
-            (type == 'notice') => 'bg-yellow-50 border-yellow-700',
-            (type == 'error') => 'bg-red-50 border-red-700',
+            (type == 'important') => 'bg-red-50 border-red-700',
             () => 'bg-gray-50 border-gray-700'
         )}}
         {{ class }}
@@ -23,15 +25,17 @@
     <div class="flex">
         <div class="shrink-0">
             {{ svg
-                :src="type"
+                :src="icon"
                 attr:alt=""
                 attr:aria-hidden="true"
                 attr:class="
-                    h-5 w-5 fill-current motion-safe:transition-colors
+                    size-5 motion-safe:transition-colors {{ fill === 'stroke' ? 'stroke-current' : 'fill-current' }}
                     { switch(
+                        (type == 'notice') => 'text-gray-700',
+                        (type == 'tip') => 'text-blue-700',
+                        (type == 'warning') => 'text-yellow-700',
                         (type == 'success') => 'text-green-700',
-                        (type == 'notice') => 'text-yellow-700',
-                        (type == 'error') => 'text-red-700',
+                        (type == 'important') => 'text-red-700',
                         () => 'text-gray-700'
                     )}
                 "
@@ -41,11 +45,13 @@
             {{ if content }}
                 <h3
                     class="
-                        text-sm leading-5 font-bold
+                        text-sm
                         {{ switch(
-                            (type == 'success') => 'text-green-800',
-                            (type == 'notice') => 'text-yellow-800',
-                            (type == 'error') => 'text-red-800',
+                            (type == 'notice') => 'text-gray-700',
+                            (type == 'tip') => 'text-blue-700',
+                            (type == 'warning') => 'text-yellow-700',
+                            (type == 'success') => 'text-green-700',
+                            (type == 'important') => 'text-red-700',
                             () => 'text-gray-800'
                         )}}
                     "
