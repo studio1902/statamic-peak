@@ -20,14 +20,6 @@ fields:
                 localizable: true
                 width: 66
             -
-              handle: banner
-              field:
-                type: banner
-                display: Banner
-                content: 'This is a banner.'
-                state: tip
-                icon: add-tag
-            -
               handle: email
               field:
                 display: 'Email address'
