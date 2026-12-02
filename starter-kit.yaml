@@ -17,6 +17,7 @@ export_paths:
   - config/statamic/live_preview.php
   - config/statamic/search.php
   - config/statamic/static_caching.php
+  - config/statamic/users.php
   - lang/
   - public/_build
   - public/images
