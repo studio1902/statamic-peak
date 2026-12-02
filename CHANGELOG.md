@@ -1,5 +1,10 @@
 # Changelog
 
+## v22.8.0 (2026-12-02)
+
+### What's new
+- Enforce 2fa on all roles. 6d911234 by @robdekort
+
 ## v22.7.0 (2026-11-29)
 
 ### What's new
