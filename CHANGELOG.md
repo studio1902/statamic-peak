@@ -1,5 +1,10 @@
 # Changelog
 
+## v22.8.1 (2026-12-03)
+
+### What's new
+- Remove unused CSS file. 3e1f5952 by @robdekort
+
 ## v22.8.0 (2026-12-02)
 
 ### What's new
