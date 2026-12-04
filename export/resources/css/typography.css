@@ -61,27 +61,27 @@
         text-wrap: balance;
     }
 
-    h1, .heading-size-1 {
+    h1 {
         font-size: var(--typography-h1);
     }
 
-    h2, .heading-size-2 {
+    h2 {
         font-size: var(--typography-h2);
     }
 
-    h3, .heading-size-3 {
+    h3 {
         font-size: var(--typography-h3);
     }
 
-    h4, .heading-size-4 {
+    h4 {
         font-size: var(--typography-h4);
     }
 
-    h5, .heading-size-5 {
+    h5 {
         font-size: var(--typography-h5);
     }
 
-    h6, .heading-size-6 {
+    h6 {
         font-size: var(--typography-h6);
     }
 
@@ -164,6 +164,30 @@
             }
         }
     }
+}
+
+@utility heading-size-1 {
+    font-size: var(--typography-h1);
+}
+
+@utility heading-size-2 {
+    font-size: var(--typography-h2);
+}
+
+@utility heading-size-3 {
+    font-size: var(--typography-h3);
+}
+
+@utility heading-size-4 {
+    font-size: var(--typography-h4);
+}
+
+@utility heading-size-5 {
+    font-size: var(--typography-h5);
+}
+
+@utility heading-size-6 {
+    font-size: var(--typography-h6);
 }
 
 @utility prose-invert {
