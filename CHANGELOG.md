@@ -1,8 +1,13 @@
 # Changelog
 
+## v22.8.2 (2026-12-04)
+
+### What's improved
+- Turn `.heading-size-*` into utilities. 92bda665 by @robdekort
+
 ## v22.8.1 (2026-12-03)
 
-### What's new
+### What's improved
 - Remove unused CSS file. 3e1f5952 by @robdekort
 
 ## v22.8.0 (2026-12-02)
